@@ -8,10 +8,12 @@
 </head>
 
 <body>
+    @include('Header')
+    <main class="container mt-5">
+        <h1>{{ $title }}</h1>
+        <p class="lead">{{ $description }}</p>
+    </main>
 
-    <h1>{{ $title }}</h1>
-
-    <p>{{ $description }}</p>
 </body>
 
 </html>
